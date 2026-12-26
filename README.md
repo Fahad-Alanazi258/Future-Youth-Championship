@@ -11,7 +11,7 @@
 
 | Metric | Result |
 |--------|--------|
-| Site visits | **300** |
+| Site visits | **300+** |
 | Predictions submitted | **69** |
 | Prediction winners | **3** |
 | Teams | **16** |
